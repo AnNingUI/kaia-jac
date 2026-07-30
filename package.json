@@ -1,0 +1,61 @@
+{
+  "name": "kaia-jsc",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Safe compile-time macros and AST transforms for JS/TS bundlers. Easy like value-macros, general like AST rewrites, structured like a TokenStream.",
+  "license": "MIT",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./api": "./dist/api.mjs",
+    "./esbuild": "./dist/esbuild.mjs",
+    "./rolldown": "./dist/rolldown.mjs",
+    "./rollup": "./dist/rollup.mjs",
+    "./rspack": "./dist/rspack.mjs",
+    "./vite": "./dist/vite.mjs",
+    "./webpack": "./dist/webpack.mjs",
+    "./transformers": "./dist/transformers.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "compile-time",
+    "macro",
+    "ast",
+    "oxc",
+    "kaia",
+    "bundler",
+    "vite",
+    "rolldown",
+    "rollup"
+  ],
+  "dependencies": {
+    "esrap": "^2.3.0",
+    "magic-string-ast": "^2.1.1",
+    "oxc-parser": "^0.142.0",
+    "oxc-walker": "^1.0.0",
+    "rolldown-string": "^0.3.1",
+    "unplugin": "^3.3.0",
+    "vite": "^8.1.5",
+    "vite-node": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "rollup": "^4.62.3",
+    "tsdown": "^0.22.14",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

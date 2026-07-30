@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.log
+coverage
+tests/fixtures/_tmp_*
+.omo
+.omo\run-continuation
+.pi
+.codegraph
+logs
+pnpm-lock.yaml
