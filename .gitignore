@@ -5,6 +5,7 @@ dist
 coverage
 tests/fixtures/_tmp_*
 .omo
+.omc
 .omo\run-continuation
 .pi
 .codegraph
